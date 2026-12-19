@@ -36,6 +36,8 @@ jobs:
       - name: Build MkDocs
         # run: uv run mkdocs build --strict
         run: uv run mkdocs build
+        env:
+          PUBLIC_GA_ID: ${{ vars.PUBLIC_GA_ID }}
       - name: Create branded 404 page
         run: node scripts/create-github-pages-404.mjs site/
       - name: Upload Pages artifact

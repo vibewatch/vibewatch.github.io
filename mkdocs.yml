@@ -84,7 +84,7 @@ plugins:
 extra:
   analytics:
     provider: google
-    property: G-B3FDBWD72F
+    property: !ENV [PUBLIC_GA_ID, ""]
   sources:
     twitter:
       label: Twitter

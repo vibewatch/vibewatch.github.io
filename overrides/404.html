@@ -1,0 +1,12 @@
+{% extends "main.html" %}
+
+{% block content %}
+<section style="max-width:44rem;margin:4rem auto;text-align:center;padding:2rem">
+  <p style="font-size:5rem;font-weight:800;line-height:1;margin:0;color:var(--md-accent-fg-color)">404</p>
+  <h1 style="margin:1.5rem 0 .75rem">
+    {% if config.theme.language == "zh" %}这个信号不在雷达上{% else %}This signal is off the radar{% endif %}
+  </h1>
+  <p>{% if config.theme.language == "zh" %}这个页面可能已移动或不存在。返回首页继续追踪 AI 趋势。{% else %}This page may have moved or no longer exists. Return home to keep tracking the latest AI trends.{% endif %}</p>
+  <a class="md-button md-button--primary" href="{{ 'index.html' | url }}">{% if config.theme.language == "zh" %}返回 AI趋势速递{% else %}Back to AI Pulse Daily{% endif %}</a>
+</section>
+{% endblock %}
